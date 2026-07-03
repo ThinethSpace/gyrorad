@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Editor local history
+.history/
+
+# KiCad lock, backup & cache files
+*.lck
+~*.lck
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+_autosave-*
