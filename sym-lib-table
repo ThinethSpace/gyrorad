@@ -3,4 +3,5 @@
 	(lib (name "DRV8313PWP") (type "KiCad") (uri "${KIPRJMOD}/lib/symbols/DRV8313PWP.kicad_sym") (options "") (descr ""))
 	(lib (name "STM32G431KBT6") (type "KiCad") (uri "${KIPRJMOD}/lib/symbols/STM32G431KBT6.kicad_sym") (options "") (descr ""))
 	(lib (name "LMR16020PDDA") (type "KiCad") (uri "${KIPRJMOD}/lib/symbols/LMR16020PDDA.kicad_sym") (options "") (descr ""))
+	(lib (name "DRV8311HRRWR") (type "KiCad") (uri "${KIPRJMOD}/lib/symbols/DRV8311HRRWR.kicad_sym") (options "") (descr ""))
 )

@@ -3,4 +3,5 @@
 	(lib (name "STM32G431KBT6") (type "KiCad") (uri "${KIPRJMOD}/lib/footprints/STM32G431KBT6.pretty") (options "") (descr ""))
 	(lib (name "DRV8313PWP") (type "KiCad") (uri "${KIPRJMOD}/lib/footprints/DRV8313PWP.pretty") (options "") (descr ""))
 	(lib (name "LMR16020PDDA") (type "KiCad") (uri "${KIPRJMOD}/lib/footprints/LMR16020PDDA.pretty") (options "") (descr ""))
+	(lib (name "DRV8311HRRWR") (type "KiCad") (uri "${KIPRJMOD}/lib/footprints/DRV8311HRRWR.pretty") (options "") (descr ""))
 )
